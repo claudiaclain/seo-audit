@@ -1,0 +1,32 @@
+{
+  "name": "seo-audit",
+  "version": "1.0.0",
+  "description": "Lightweight SEO Audit Tool — CLI + REST API. Audits any URL and generates JSON/HTML reports.",
+  "main": "server.js",
+  "bin": {
+    "seo-audit": "./audit.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "audit": "node audit.js"
+  },
+  "keywords": [
+    "seo",
+    "audit",
+    "cli",
+    "api",
+    "cheerio",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0",
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
